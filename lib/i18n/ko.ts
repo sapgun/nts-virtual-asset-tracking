@@ -466,8 +466,8 @@ export const ko: Dict = {
     scenarioTitle: "시나리오",
     effectiveLabel: "과세 시작",
     effective2027: "2027년 — 현행법",
-    effective2029: "2029년 — 유예 추진안",
-    carryforwardLabel: "손실 이월공제 (제안, 3년)",
+    effective2029: "2029년 — 본회의 통과, 공포 대기",
+    carryforwardLabel: "손실 이월공제 (본회의 통과, 3년)",
     carryforwardOn: "적용",
     carryforwardOff: "미적용",
     resultsTitle: "추정 결과",
@@ -480,9 +480,9 @@ export const ko: Dict = {
     filing2028: "2028년 5월",
     filing2030: "2030년 5월",
     disclaimer:
-      "추정치이며 세무 조언이 아닙니다. 2026-11-18 기준 현행법 기준이며, 2029년 유예와 손실 이월공제는 제안일 뿐 법이 아닙니다.",
+      "추정치이며 세무 조언이 아닙니다. 2026-12-03 기준 현행법 기준이며, 2029년 유예와 손실 이월공제는 12월 2일 본회의를 통과했으나 공포 전이라 아직 법이 아닙니다.",
     note50m:
-      "제안된 기본공제 5,000만 원 상향은 이 계산에 반영하지 않았습니다.",
+      "기본공제 5,000만 원 상향안은 무산돼 이 계산에 반영하지 않았습니다.",
   },
   capability: {
     eyebrow: "기능 등록부",
