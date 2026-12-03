@@ -134,6 +134,6 @@ test('calculator dictionary keys match in both locales', () => {
   assert.deepEqual(keyPaths(ko.calculator), keyPaths(en.calculator));
   assert.equal(en.shell.nav.calculator.label, 'Calculator');
   assert.equal(ko.shell.nav.calculator.label, '세액 계산기');
-  assert.ok(en.calculator.disclaimer.includes('2026-11-18'));
-  assert.ok(ko.calculator.disclaimer.includes('2026-11-18'));
+  assert.ok(en.calculator.disclaimer.includes('2026-12-03'));
+  assert.ok(ko.calculator.disclaimer.includes('2026-12-03'));
 });
