@@ -489,8 +489,8 @@ export const en = {
     scenarioTitle: "Scenarios",
     effectiveLabel: "Taxation start",
     effective2027: "2027 — current law",
-    effective2029: "2029 — plenary passed, awaiting promulgation",
-    carryforwardLabel: "Loss carryforward (plenary passed, 3 years)",
+    effective2029: "2029 — promulgated (Law No. 22151)",
+    carryforwardLabel: "Loss carryforward (promulgated, 3 years)",
     carryforwardOn: "On",
     carryforwardOff: "Off",
     resultsTitle: "Estimate",
@@ -503,7 +503,7 @@ export const en = {
     filing2028: "May 2028",
     filing2030: "May 2030",
     disclaimer:
-      "Estimate only, not tax advice. Based on current law as of 2026-12-03; the 2029 deferral and the loss carryforward passed the plenary on December 2 but are not yet law pending promulgation.",
+      "Estimate only, not tax advice. Based on current law as of 2026-12-23; the 2029 deferral and the loss carryforward were promulgated as Law No. 22151 on December 22 and are now confirmed.",
     note50m:
       "The basic-deduction increase to KRW 50M failed and is not reflected in this calculation.",
   },
